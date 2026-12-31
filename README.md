@@ -4,9 +4,8 @@
   -->
   <h2>Hi, I'm Daniel Pham.</h2>
   <p>
-    <a href="https://danielpham-cs.github.io/"><img src="https://img.shields.io/badge/Website-111111?style=for-the-badge" alt="Website" /></a>
-    <a href="https://www.linkedin.com/in/daniel-pham-567989213/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-    <a href="https://danielpham-cs.github.io/assets/Pham-Tung-Duong-CV.pdf"><img src="https://img.shields.io/badge/CV-2563EB?style=for-the-badge" alt="CV" /></a>
+    <a href="https://danielpham-cs.github.io/"><img src="assets/icons/website.svg" alt="Website" /></a>
+    <a href="https://www.linkedin.com/in/daniel-pham-567989213/"><img src="assets/icons/linkedin.svg" alt="LinkedIn" /></a>
   </p>
 </div>
 
@@ -35,15 +34,15 @@
   <p>
     <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />
     <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black" alt="Hugging Face" />
-    <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="pandas" />
+    <img src="https://img.shields.io/badge/pandas-5B4B9A?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="pandas" />
     <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
   </p>
   <h4>Software Engineering</h4>
   <p>
     <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt=".NET" />
     <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&amp;logo=angular&amp;logoColor=white" alt="Angular" />
-    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
-    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
+    <img src="https://img.shields.io/badge/React-087EA4?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React" />
+    <img src="https://img.shields.io/badge/Next.js-4B5563?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
     <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
     <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge" alt="SQL Server" />
   </p>
@@ -51,7 +50,7 @@
   <p>
     <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
     <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
-    <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS" />
+    <img src="https://img.shields.io/badge/AWS-C2570C?style=for-the-badge" alt="AWS" />
     <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&amp;logo=latex&amp;logoColor=white" alt="LaTeX" />
   </p>
 </div>
