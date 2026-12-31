@@ -10,8 +10,9 @@
 </div>
 
 <h2>👋 About Me</h2>
-<p>I'm Pham Tung Duong, also known as Daniel, a software engineer with 3 years of industry experience, now pursuing an M.S. in Computer Science at National Cheng Kung University (NCKU), Taiwan, in the Intelligent Information Retrieval (IIR) Lab.</p>
-<p>I build LLM-powered systems that automate real-world engineering workflows, from LLM serving and RAG pipelines to production backend services. I'm particularly interested in bringing AI into engineering and manufacturing processes.</p>
+<p>I'm Pham Tung Duong, also known as Daniel, an M.S. student in Computer Science at National Cheng Kung University (NCKU), Taiwan, in the Intelligent Information Retrieval (IIR) Lab.</p>
+<p>My research focuses on AI and natural language processing, with a particular interest in large language models and LLM agents.</p>
+<p>Before moving to research, I spent 3 years as a software engineer. That background shapes how I work: I like turning research ideas into systems that people can use, from LLM serving and RAG pipelines to production backend services.</p>
 
 <h2>Tech Stack</h2>
 <div align="left">
