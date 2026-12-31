@@ -10,15 +10,8 @@
 </div>
 
 <h2>👋 About Me</h2>
-<p>I'm Pham Tung Duong, also known as Daniel, a software engineer and M.S. student in Computer Science at National Cheng Kung University (NCKU), Taiwan, where I work in the Intelligent Information Retrieval (IIR) Lab.</p>
-<p>My interests are information retrieval, retrieval-augmented generation and large language models. Before moving to research, I built web and backend systems with .NET and Angular at Pixelz and EVIZI.</p>
-
-<h2>Selected Projects</h2>
-<ul>
-  <li><a href="https://github.com/danielpham-cs/sheettwin"><b>SheetTwin</b></a>: a local AI agent that audits Excel workbooks, traces how each number is calculated and tests fixes without changing the original file.</li>
-  <li><a href="https://github.com/danielpham-cs/taiwanese-street-food-explorer"><b>Taiwanese Street Food Explorer</b></a>: text, photo and hybrid recipe search in Chinese and English, built on CLIP.</li>
-  <li><a href="https://github.com/danielpham-cs/digital-pathology-ui"><b>PathologyAI</b></a>: a whole-slide image viewer and analysis interface, built as a hackathon demo on synthetic data.</li>
-</ul>
+<p>I'm Pham Tung Duong, also known as Daniel, a software engineer with 3 years of industry experience, now pursuing an M.S. in Computer Science at National Cheng Kung University (NCKU), Taiwan, in the Intelligent Information Retrieval (IIR) Lab.</p>
+<p>I build LLM-powered systems that automate real-world engineering workflows, from LLM serving and RAG pipelines to production backend services. I'm particularly interested in bringing AI into engineering and manufacturing processes.</p>
 
 <h2>Tech Stack</h2>
 <div align="left">
@@ -30,27 +23,45 @@
     <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
     <img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge" alt="SQL" />
   </p>
-  <h4>AI &amp; Machine Learning</h4>
+  <h4>AI &amp; LLM</h4>
   <p>
-    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />
+    <img src="https://img.shields.io/badge/vLLM-2563EB?style=for-the-badge&amp;logo=vllm&amp;logoColor=white" alt="vLLM" />
+    <img src="https://img.shields.io/badge/LiteLLM-0F766E?style=for-the-badge" alt="LiteLLM" />
+    <img src="https://img.shields.io/badge/Ollama-4B5563?style=for-the-badge&amp;logo=ollama&amp;logoColor=white" alt="Ollama" />
+    <img src="https://img.shields.io/badge/LangChain-1C7C6E?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" alt="LangChain" />
     <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&amp;logo=huggingface&amp;logoColor=black" alt="Hugging Face" />
+    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch" />
     <img src="https://img.shields.io/badge/pandas-5B4B9A?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="pandas" />
-    <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
+    <img src="https://img.shields.io/badge/NumPy-4D77CF?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy" />
   </p>
-  <h4>Software Engineering</h4>
+  <h4>Backend</h4>
   <p>
     <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&amp;logo=dotnet&amp;logoColor=white" alt=".NET" />
+    <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
+    <img src="https://img.shields.io/badge/Flask-2B8CA3?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask" />
+    <img src="https://img.shields.io/badge/Django-16803C?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Django" />
+    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js" />
+  </p>
+  <h4>Frontend</h4>
+  <p>
     <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&amp;logo=angular&amp;logoColor=white" alt="Angular" />
     <img src="https://img.shields.io/badge/React-087EA4?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React" />
     <img src="https://img.shields.io/badge/Next.js-4B5563?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
-    <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
-    <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge" alt="SQL Server" />
+    <img src="https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
   </p>
-  <h4>Tools</h4>
+  <h4>Databases</h4>
   <p>
-    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+    <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge" alt="SQL Server" />
+    <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB" />
+    <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis" />
+  </p>
+  <h4>Cloud &amp; Tools</h4>
+  <p>
     <img src="https://img.shields.io/badge/AWS-C2570C?style=for-the-badge" alt="AWS" />
+    <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+    <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
+    <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
     <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&amp;logo=latex&amp;logoColor=white" alt="LaTeX" />
   </p>
 </div>
